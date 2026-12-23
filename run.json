@@ -1,0 +1,18 @@
+{
+  "base_model": "Qwen/Qwen2.5-3B-Instruct",
+  "licence": "Apache-2.0",
+  "params_b": 3.0,
+  "method": "scaffolded",
+  "models": "one",
+  "tools": [
+    "regex_vocab_fast_path_and_llm_reader",
+    "llm_unseen_log_layout_mapper",
+    "llm_instruction_and_rule_classifier",
+    "approver_history_preference_learner",
+    "privacy_safe_capsule_filter",
+    "maya_human_context_team_scorer",
+    "ctr2_simulator_planner",
+    "month_by_month_event_monitor"
+  ],
+  "command": "python round_a_agent.py --set data/round_a --out submission/full --arm full --llm http://localhost:8000/v1 --model Qwen/Qwen2.5-3B-Instruct"
+}

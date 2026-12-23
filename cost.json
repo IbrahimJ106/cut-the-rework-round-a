@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "licence": "Apache-2.0",
+  "params_b": 3.0,
+  "gpu": "T4",
+  "train_gpu_hours": 0.0,
+  "eval_gpu_hours": 0.2368,
+  "companies": 18,
+  "seconds_per_company": 47.36,
+  "tokens_in": 7461252,
+  "tokens_out": 144178,
+  "tokens_in_per_company": 414514,
+  "tokens_out_per_company": 8010,
+  "llm_calls": 33069
+}

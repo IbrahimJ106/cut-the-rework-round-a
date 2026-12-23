@@ -1,0 +1,2 @@
+{"src": "PR26-E1-15", "performer": "D3-R2", "reviewer": "NONE", "escalation": "D3-R5", "autonomy": 0, "triggers": ["sensitive_case"], "limit": 72, "skill": "approval", "level": 3, "evidence": "certified"}
+{"src": "PR26-E2-13", "performer": "D3-R1", "reviewer": "NONE", "escalation": "D3-R5", "autonomy": 0, "triggers": ["sensitive_case"], "limit": 72, "skill": "approval", "level": 3, "evidence": "certified"}

@@ -1,0 +1,2 @@
+{"src": "PR47-E1-05", "performer": "D5-R3", "reviewer": "NONE", "escalation": "D5-R5", "autonomy": 0, "triggers": ["clearance_required"], "limit": 0, "skill": "intake", "level": 4, "evidence": "certified"}
+{"src": "PR47-E4-04", "performer": "D5-R3", "reviewer": "NONE", "escalation": "D5-R5", "autonomy": 0, "triggers": ["clearance_required"], "limit": 0, "skill": "intake", "level": 3, "evidence": "certified"}
